@@ -34,10 +34,14 @@
     document.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){
       document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on');cat=ch.dataset.cat;run();});});
   }
-  // location map tabs (Google embed)
-  var tabs=document.querySelectorAll('.maptab'),fr=document.getElementById('gmap');
-  tabs.forEach(function(t){t.addEventListener('click',function(){
-    tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');
-    fr.src='https://www.google.com/maps?q='+t.dataset.q+'&output=embed';fr.title='Map to '+t.dataset.name;
-  });});
+  // locations: pick a location, the Google map follows
+  var picks=document.querySelectorAll('.loc.pick'),fr=document.getElementById('gmap');
+  function pick(el){
+    picks.forEach(function(x){x.classList.remove('on')});el.classList.add('on');
+    fr.src='https://www.google.com/maps?q='+el.dataset.q+'&output=embed';fr.title='Map to '+el.dataset.name;
+  }
+  picks.forEach(function(el){
+    el.addEventListener('click',function(ev){if(ev.target.closest('a'))return;pick(el);});
+    el.addEventListener('keydown',function(ev){if((ev.key==='Enter'||ev.key===' ')&&!ev.target.closest('a')){ev.preventDefault();pick(el);}});
+  });
 })();

@@ -317,8 +317,21 @@ h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{fon
 .btn-ghost:hover,.btn-ghost-dark:hover{background:var(--ink);color:#fff;box-shadow:none}
 .site-footer .btn{background:var(--green);color:#fff;border:1.5px solid var(--lime);box-shadow:none}
 
-/* locations map (Google embed) */
-.maptabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
-.maptab{font-family:var(--body);font-weight:500;font-size:.95rem;background:var(--card);border:1.5px solid var(--ink);border-radius:8px;padding:.45rem 1rem;cursor:pointer;color:var(--ink)}
-.maptab.on{background:var(--ink);color:#fff}
-.map{display:block;width:100%;height:460px;border:1.5px solid var(--ink);border-radius:12px;background:#e6e1d0}
+/* locations: list on the left, map on the right */
+.locsplit{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:2rem;align-items:start}
+.locside{display:grid;gap:1rem}
+.locside .loc{display:block;padding:1.1rem 1.2rem;border:1.5px solid var(--ink);border-radius:12px;background:var(--card);cursor:pointer;transition:box-shadow .15s,background .15s}
+.locside .loc:hover{box-shadow:0 8px 20px rgba(22,26,21,.14)}
+.locside .loc.on{background:#fff;box-shadow:inset 5px 0 0 var(--green),0 8px 20px rgba(22,26,21,.14)}
+.locside .loc h3{font-size:1.3rem;margin:.1rem 0 .2rem}
+.locside .addr{margin:0 0 .6rem;font-size:.95rem}
+.locside .hrs{margin:0 0 .8rem}
+.locside .loc-actions{flex-direction:row;flex-wrap:wrap;margin:0}
+.mapwrap{position:sticky;top:90px}
+.map{display:block;width:100%;height:560px;border:1.5px solid var(--ink);border-radius:12px;background:#e6e1d0}
+/* contact page */
+.contact-grid{align-items:start}
+.contact select{font:inherit;padding:.65rem .8rem;border:1.5px solid var(--ink);border-radius:8px;background:#fff}
+.phones{list-style:none;margin:0 0 1rem;padding:0}.phones li{display:flex;justify-content:space-between;padding:.3rem 0;border-bottom:1px dotted var(--line)}
+.lead2{font-size:1.15rem;color:var(--muted);margin:0 auto 1.5rem;max-width:44ch}
+@media(max-width:960px){.locsplit{grid-template-columns:1fr}.mapwrap{position:static;order:-1}.map{height:340px}}

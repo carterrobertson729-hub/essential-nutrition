@@ -20,7 +20,7 @@ def photo(n, ext='jpg'):
 
 
 NAV = [('index.html', 'Home'), ('menu.html', 'Menu'), ('products.html', 'Products'), ('coaches.html', 'Coaches'),
-       ('results.html', 'Results'), ('locations.html', 'Locations'), ('join.html', 'Join the Team')]
+       ('results.html', 'Results'), ('locations.html', 'Locations'), ('contact.html', 'Contact'), ('join.html', 'Join the Team')]
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">')
 
@@ -219,30 +219,58 @@ res += sec('<p class="disclaimer">Results shown are from individual customers an
 write('results.html', page('results.html', 'Results | Essential Nutrition', 'Real customer challenge results and before and after photos.', res,
       phero('Results', 'Real people. <em>Real results.</em>', 'Challenge stories and before & after photos from Essential Nutrition customers.')))
 
-# ---------- LOCATIONS ----------
-form = f"""<form class="contact" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="contact"><p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
-<h3>Send us a message</h3><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
-<label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn" type="submit">Send</button>
-<p class="small">Or email <a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a></p></form>"""
+# ---------- LOCATIONS (list on the left, Google map on the right) ----------
 def gq(l):
     return (l['addr'] + ', ' + l['city']).replace(' ', '+')
 
 
-tabs = ''.join(f'<button class="maptab{" on" if i == 0 else ""}" data-q="{e(gq(l))}" data-name="{e(l["name"])}">{e(l["town"])}</button>' for i, l in enumerate(LOC))
-mapsec = (f'<div class="maptabs" role="tablist" aria-label="Choose a location">{tabs}</div>'
-          f'<iframe id="gmap" class="map" title="Map to {e(LOC[0]["name"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" '
-          f'src="https://www.google.com/maps?q={gq(LOC[0])}&amp;output=embed"></iframe>'
-          f'<p class="small">Tap a town to see that location on the map, then drag and zoom to look around.</p>')
-loc = sec(head('Find us', 'Pick a <em>location</em>') + mapsec) + sec(head('Visit us', 'Pick your <em>nearest shop</em>', 'Contact us for consulting or more information.') + f'<div class="locs">{loc_cards()}</div>') + sec(f'<div class="two center-v"><div><p class="kicker">Questions?</p><h2>Talk to <em>us</em></h2><p>Call any location, send a message, or stop by. We’re happy to help you find the right shake, tea or coach.</p></div>{form}</div>', 'tint')
-write('locations.html', page('locations.html', 'Locations & Contact | Essential Nutrition', 'Hours, addresses and phone numbers for our Saint John, Lowell, Merrillville and Cedar Lake locations.', loc,
-      phero('Locations', 'Four shops, <em>one team</em>', 'Find hours, directions and phone numbers for the location nearest you.')))
+def loc_pick():
+    out = ''
+    for i, l in enumerate(LOC):
+        hrs = ''.join(f'<li><span>{e(d)}</span><b>{e(t)}</b></li>' for d, t in l['hours'])
+        out += (f'<article class="loc pick{" on" if i == 0 else ""}" tabindex="0" role="button" aria-label="Show {e(l["name"])} on the map" '
+                f'data-q="{e(gq(l))}" data-name="{e(l["name"])}" data-open=\'{e(json.dumps(l["open"]))}\'>'
+                f'<div class="loc-top"><span class="pill open-pill" data-state="">Hours</span><h3>{e(l["name"])}</h3></div>'
+                f'<p class="addr">{e(l["addr"])}, {e(l["city"])}</p><ul class="hrs">{hrs}</ul>'
+                f'<p class="loc-actions"><a class="btn btn-sm" href="tel:{l["phone"].replace("-", "")}">Call {e(l["phone"])}</a> '
+                f'<a class="btn btn-sm btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query={e(gq(l))}">Directions</a></p></article>')
+    return out
+
+
+split = (f'<div class="locsplit"><div class="locside">{loc_pick()}</div>'
+         f'<div class="mapwrap"><iframe id="gmap" class="map" title="Map to {e(LOC[0]["name"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" '
+         f'src="https://www.google.com/maps?q={gq(LOC[0])}&amp;output=embed"></iframe>'
+         f'<p class="small">Choose a location on the left to see it on the map. Drag and zoom to look around.</p></div></div>')
+loc = sec(head('Find us', 'Our <em>four locations</em>') + split)
+write('locations.html', page('locations.html', 'Locations | Essential Nutrition', 'Hours, addresses, phone numbers and a map for our Saint John, Lowell, Merrillville and Cedar Lake locations.', loc,
+      phero('Locations', 'Four shops, <em>one team</em>', 'Pick a location to see its hours and find it on the map.')))
+
+# ---------- CONTACT ----------
+opts = ''.join(f'<option>{e(l["name"])} ({e(l["town"])})</option>' for l in LOC)
+form = f"""<form class="contact" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="contact"><p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
+<h3>Ask us a question</h3>
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+<label>Which location is closest to you?<select name="location"><option value="">Not sure</option>{opts}</select></label>
+<label>Your question<textarea name="message" rows="6" required></textarea></label>
+<button class="btn" type="submit">Send message</button></form>"""
+phones = ''.join(f'<li><span>{e(l["town"])}</span><a href="tel:{l["phone"].replace("-", "")}">{e(l["phone"])}</a></li>' for l in LOC)
+side = (f'<div class="panel"><h3>Prefer to call or email?</h3><p>Questions about shakes, teas, coaching or the products? We’re happy to help.</p>'
+        f'<p><b>Email</b><br><a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a></p><p><b>Call a location</b></p><ul class="phones">{phones}</ul>'
+        f'<p class="small">Hours and addresses are on the <a href="locations.html">Locations</a> page.</p></div>')
+write('contact.html', page('contact.html', 'Contact | Essential Nutrition', 'Ask Essential Nutrition a question about shakes, teas, coaching or business opportunities.',
+      sec(f'<div class="two contact-grid">{form}{side}</div>'),
+      phero('Contact', 'Got a <em>question?</em>', 'Send us a message and we’ll get back to you, or call the location nearest you.')))
+write('thanks.html', page('thanks.html', 'Thank you | Essential Nutrition', 'Thanks for your message.',
+      sec('<div class="center"><h2>Thank you!</h2><p class="lead2">We got your message and will get back to you soon.</p><p><a class="btn" href="index.html">Back to the home page</a></p></div>')))
 
 # ---------- JOIN ----------
 bt = ''.join(f'<p>{e(t)}</p>' for t in S['biz_text'])
 join = sec(f'<div class="two center-v"><div>{bt}<p><b>To learn more about our member distribution opportunity,</b> call us at <a href="tel:2195580111">219-558-0111</a> or email <a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a>.</p></div>'
-           f'<div class="panel"><h3>Get involved</h3><ul class="ticks"><li>Supply great-tasting nutrition to people in your community</li><li>Work alongside our coaches</li><li>Meal replacement shakes and supplements your clients will love</li></ul><a class="btn" href="locations.html#contact">Contact us</a></div></div>'
+           f'<div class="panel"><h3>Get involved</h3><ul class="ticks"><li>Supply great-tasting nutrition to people in your community</li><li>Work alongside our coaches</li><li>Meal replacement shakes and supplements your clients will love</li></ul><a class="btn" href="contact.html">Contact us</a></div></div>'
            f'<p class="disclaimer">{e(S["biz_disclaimer"])}</p>')
 write('join.html', page('join.html', 'Join the Team | Essential Nutrition', 'Business opportunities with Essential Nutrition.', join,
       phero('Business opportunities', 'Spread the <em>word</em>', 'Once you try our products, you might want to share them. Here is how.')))
-print('Built 7 pages.')
+print('Built 9 pages.')
