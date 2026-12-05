@@ -38,7 +38,7 @@ def loc_cards(compact=False):
     return out
 
 
-def page(fname, title, desc, body, hero=''):
+def page(fname, title, desc, body, hero='', extra_head='', extra_foot=''):
     nav = ''.join(f'<a href="{h}"{" class=\"active\"" if h == fname else ""}>{t}</a>' for h, t in NAV)
     return f"""<!doctype html>
 <html lang="en"><head>
@@ -49,6 +49,7 @@ def page(fname, title, desc, body, hero=''):
 <link rel="icon" href="photos/logo.png">
 {FONTS}
 <link rel="stylesheet" href="styles.css">
+{extra_head}
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -66,6 +67,7 @@ def page(fname, title, desc, body, hero=''):
   <p class="legal">&copy; 2026 Essential Nutrition &middot; <a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a><br>
   Independent Herbalife distributors. Herbalife&reg; names and product images belong to Herbalife. Individual results vary.</p>
 </footer>
+{extra_foot}
 <script src="main.js"></script>
 </body></html>"""
 
@@ -223,9 +225,14 @@ form = f"""<form class="contact" name="contact" method="POST" data-netlify="true
 <h3>Send us a message</h3><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
 <label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn" type="submit">Send</button>
 <p class="small">Or email <a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a></p></form>"""
-loc = sec(head('Visit us', 'Pick your <em>nearest shop</em>', 'Contact us for consulting or more information.') + f'<div class="locs">{loc_cards()}</div>') + sec(f'<div class="two center-v"><div><p class="kicker">Questions?</p><h2>Talk to <em>us</em></h2><p>Call any location, send a message, or stop by. We’re happy to help you find the right shake, tea or coach.</p></div>{form}</div>', 'tint')
+pins = [{'n': l['name'], 'a': l['addr'] + ', ' + l['city'], 'p': l['phone'], 'lat': l['lat'], 'lng': l['lng'],
+         'd': 'https://www.google.com/maps/search/?api=1&query=' + (l['addr'] + ' ' + l['city']).replace(' ', '+')} for l in LOC]
+mapsec = f'<div id="map" class="map" role="region" aria-label="Map of our four locations" data-pins=\'{e(json.dumps(pins))}\'></div><p class="small">Drag to move around, scroll or use the + and − buttons to zoom, and tap a pin for the address and directions.</p>'
+loc = sec(head('Find us', 'Four locations, <em>one map</em>') + mapsec) + sec(head('Visit us', 'Pick your <em>nearest shop</em>', 'Contact us for consulting or more information.') + f'<div class="locs">{loc_cards()}</div>') + sec(f'<div class="two center-v"><div><p class="kicker">Questions?</p><h2>Talk to <em>us</em></h2><p>Call any location, send a message, or stop by. We’re happy to help you find the right shake, tea or coach.</p></div>{form}</div>', 'tint')
+LEAF_CSS = '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">'
+LEAF_JS = '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>\n<script src="map.js"></script>'
 write('locations.html', page('locations.html', 'Locations & Contact | Essential Nutrition', 'Hours, addresses and phone numbers for our Saint John, Lowell, Merrillville and Cedar Lake locations.', loc,
-      phero('Locations', 'Four shops, <em>one team</em>', 'Find hours, directions and phone numbers for the location nearest you.')))
+      phero('Locations', 'Four shops, <em>one team</em>', 'Find hours, directions and phone numbers for the location nearest you.'), LEAF_CSS, LEAF_JS))
 
 # ---------- JOIN ----------
 bt = ''.join(f'<p>{e(t)}</p>' for t in S['biz_text'])
