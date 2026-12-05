@@ -397,3 +397,25 @@ em{color:inherit}
 .site-footer{background:#1d211c}
 .site-footer .btn{background:transparent;border:1px solid #fff;color:#fff}
 .locs{border-top:1px solid var(--line)}
+
+
+/* a little color */
+:root{--sage:#eef3e4}
+.tint,.board,.dark{background:var(--sage)}
+.site-header{border-bottom:3px solid var(--green-logo)}
+.hero{background:linear-gradient(180deg,#fff 0,#fff 60%,var(--sage) 100%)}
+.catcard{border-top:5px solid #c9366a}
+.catcard.c1{border-top-color:#7a4a32}.catcard.c2{border-top-color:#e8861f}
+.path{border-top:4px solid var(--green-logo)}
+.path:nth-child(2){border-top-color:#e8861f}.path:nth-child(3){border-top-color:#c9366a}
+.panel{border-top:4px solid var(--green-logo)}
+.coach{border-left:4px solid var(--green-logo)}
+.rcard{border-top:4px solid var(--green-logo)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.locside .loc.on{background:#f7faf2}
+.prod .buy{color:var(--green)}
+.num{color:#e8861f}
+.noimg{width:110px;height:110px;border-radius:50%;background:#f3d3dd;border:1px solid #c9366a;color:#8a1f45;font-size:.8rem;font-weight:600;line-height:1.2;text-align:center;font-family:var(--body)}
+.nfacts{background:#fff}
+.phero{border-bottom:4px solid var(--green-logo)}
+.site-footer{border-top:4px solid var(--green-logo)}

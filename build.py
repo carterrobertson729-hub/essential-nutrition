@@ -177,7 +177,7 @@ write('menu.html', page('menu.html', 'Menu | Essential Nutrition', f'{n_flavors}
 def prod_grid(items, cls=''):
     out = ''
     for n, p, l in items:
-        img = f'<img src="{photo(p)}" alt="{e(n)}" loading="lazy">' if p and photo(p) else f'<span class="noimg">{e(n[0])}</span>'
+        img = f'<img src="{photo(p)}" alt="{e(n)}" loading="lazy">' if p and photo(p) else f'<span class="noimg">Photo<br>coming soon</span>'
         out += f'<a class="prod {cls}" href="{e(l)}" target="_blank" rel="noopener"><span class="pimgbox">{img}</span><b>{e(n)}</b><span class="buy">Order &rarr;</span></a>'
     return f'<div class="prods">{out}</div>'
 
