@@ -22,7 +22,7 @@ def photo(n, ext='jpg'):
 NAV = [('index.html', 'Home'), ('menu.html', 'Menu'), ('products.html', 'Products'), ('coaches.html', 'Coaches'),
        ('results.html', 'Results'), ('locations.html', 'Locations'), ('join.html', 'Join the Team')]
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&family=Caveat+Brush&display=swap" rel="stylesheet">')
 
 
 def loc_cards(compact=False):
@@ -90,7 +90,6 @@ def phero(kicker, title, sub, img=''):
 
 # ---------- HOME ----------
 flav_names = [i['name'] for c in CATS for i in c['items']]
-ticker = ''.join(f'<span>{e(n)}</span>' for n in flav_names[::2][:40])
 hero = f"""<section class="hero"><div class="wrap hero-grid">
   <div class="hero-copy">
     <p class="kicker">Saint John &middot; Lowell &middot; Merrillville &middot; Cedar Lake</p>
@@ -99,13 +98,9 @@ hero = f"""<section class="hero"><div class="wrap hero-grid">
     <div class="actions"><a class="btn" href="menu.html">See the menu</a><a class="btn btn-ghost" href="{e(STORE)}" target="_blank" rel="noopener">Order online</a></div>
   </div>
   <div class="hero-art">
-    <div class="blob"></div>
-    <img class="hero-photo" src="{photo('hero-shakes')}" alt="Fresh fruit shakes">
-    <div class="badge b1"><b>{n_flavors}</b><span>shake flavors</span></div>
-    <div class="badge b2"><b>4</b><span>locations</span></div>
-    <div class="badge b3"><b>{len(S['coaches'])}</b><span>coaches</span></div>
-  </div></div></section>
-<div class="ticker" aria-hidden="true"><div class="track">{ticker}{ticker}</div></div>"""
+    <figure class="taped"><img class="hero-photo" src="{photo('hero-shakes')}" alt="Fresh fruit shakes"></figure>
+    <p class="note">{n_flavors} flavors,<br>and counting &rarr;</p>
+  </div></div></section>"""
 
 av = ''.join(f'<img src="{photo(c["p"])}" alt="" loading="lazy">' for c in S['coaches'] if c['p'])[:0]
 coach_av = ''.join(f'<img src="{photo(c["p"])}" alt="Coach {e(c["n"])}" loading="lazy">' for c in S['coaches'][:6] if c['p'])
@@ -149,9 +144,9 @@ for i, c in enumerate(CATS):
         sub = ', '.join(WCHOC)
         lis += f'<li data-name="white chocolate {e(sub.lower())}" data-pb="1" data-post="0"><span class="nm">White Chocolate</span><i class="tag-pb">PB</i><small>choice of {e(sub)}</small></li>'
     cols += f'<div class="flcol col{i}" data-cat="{i}"><h3>{e(c["name"])} <span class="count">{len(c["items"]) + (1 if i == 2 else 0)}</span></h3><ul>{lis}</ul></div>'
-stats = ''.join(f'<div><b>{e(v)}</b><span>{e(k)}</span></div>' for k, v in S['shake_stats'])
+stats = ''.join(f'<li><span>{e(k)}</span><b>{e(v)}</b></li>' for k, v in S['shake_stats'])
 menu = sec(f'<div id="shakes">{head("Shake flavors", "Pick your <em>flavor</em>", "Every flavor comes with 24+ essential vitamins and minerals.")}'
-           f'<div class="stats">{stats}</div><p class="legend"><i class="tag-post">&#9733;</i> can be made into a post-workout shake &nbsp; <i class="tag-pb">PB</i> contains peanut butter</p>{bar}'
+           f'<div class="nfacts"><h4>Shake Facts</h4><p>Every flavor, 24+ essential vitamins &amp; minerals</p><ul>{stats}</ul></div><p class="legend"><i class="tag-post">&#9733;</i> can be made into a post-workout shake &nbsp; <i class="tag-pb">PB</i> contains peanut butter</p>{bar}'
            f'<div class="flcols">{cols}</div><p class="none" id="none" hidden>No flavors match. Try a different search.</p></div>')
 
 st = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in S['specialty_teas'])
@@ -172,7 +167,7 @@ bw = ''.join(f'<span>{e(x)}</span>' for x in S['bowls'])
 menu += sec(f'<div class="two center-v"><img class="rounded" src="{photo("oats")}" alt="Oatmeal bowl" loading="lazy"><div><p class="kicker">Breakfast</p><h2>Oatmeal <em>bowls</em></h2><p>{e(S["bowl_text"])}</p><p><b>Almost any shake flavor can be made into a bowl. We recommend:</b></p><p class="chips big">{bw}</p></div></div>')
 menu += sec(f'<p class="center cta-line">Ready to order? <a class="btn" href="{e(STORE)}" target="_blank" rel="noopener">Order Online</a> <a class="btn btn-ghost-dark" href="locations.html">Find a location</a></p>', 'tint')
 write('menu.html', page('menu.html', 'Menu | Essential Nutrition', f'{n_flavors} shake flavors, specialty teas, add-ins, iced coffee and oatmeal bowls.', menu,
-      phero('The menu', 'Shakes, teas <em>&amp;</em> more', 'Search the full flavor list, filter by post-workout or peanut-free, and build your own drink.')))
+      phero('The menu', 'Shakes, teas &amp; <em>more</em>', 'Search the full flavor list, filter by post-workout or peanut-free, and build your own drink.')))
 
 
 # ---------- PRODUCTS ----------
