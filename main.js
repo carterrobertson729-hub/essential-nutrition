@@ -34,4 +34,10 @@
     document.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){
       document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on');cat=ch.dataset.cat;run();});});
   }
+  // location map tabs (Google embed)
+  var tabs=document.querySelectorAll('.maptab'),fr=document.getElementById('gmap');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+    fr.src='https://www.google.com/maps?q='+t.dataset.q+'&output=embed';fr.title='Map to '+t.dataset.name;
+  });});
 })();

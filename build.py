@@ -225,14 +225,18 @@ form = f"""<form class="contact" name="contact" method="POST" data-netlify="true
 <h3>Send us a message</h3><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
 <label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn" type="submit">Send</button>
 <p class="small">Or email <a href="mailto:{e(EMAIL)}">{e(EMAIL)}</a></p></form>"""
-pins = [{'n': l['name'], 'a': l['addr'] + ', ' + l['city'], 'p': l['phone'], 'lat': l['lat'], 'lng': l['lng'],
-         'd': 'https://www.google.com/maps/search/?api=1&query=' + (l['addr'] + ' ' + l['city']).replace(' ', '+')} for l in LOC]
-mapsec = f'<div id="map" class="map" role="region" aria-label="Map of our four locations" data-pins=\'{e(json.dumps(pins))}\'></div><p class="small">Drag to move around, scroll or use the + and − buttons to zoom, and tap a pin for the address and directions.</p>'
-loc = sec(head('Find us', 'Four locations, <em>one map</em>') + mapsec) + sec(head('Visit us', 'Pick your <em>nearest shop</em>', 'Contact us for consulting or more information.') + f'<div class="locs">{loc_cards()}</div>') + sec(f'<div class="two center-v"><div><p class="kicker">Questions?</p><h2>Talk to <em>us</em></h2><p>Call any location, send a message, or stop by. We’re happy to help you find the right shake, tea or coach.</p></div>{form}</div>', 'tint')
-LEAF_CSS = '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">'
-LEAF_JS = '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>\n<script src="map.js"></script>'
+def gq(l):
+    return (l['addr'] + ', ' + l['city']).replace(' ', '+')
+
+
+tabs = ''.join(f'<button class="maptab{" on" if i == 0 else ""}" data-q="{e(gq(l))}" data-name="{e(l["name"])}">{e(l["town"])}</button>' for i, l in enumerate(LOC))
+mapsec = (f'<div class="maptabs" role="tablist" aria-label="Choose a location">{tabs}</div>'
+          f'<iframe id="gmap" class="map" title="Map to {e(LOC[0]["name"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" '
+          f'src="https://www.google.com/maps?q={gq(LOC[0])}&amp;output=embed"></iframe>'
+          f'<p class="small">Tap a town to see that location on the map, then drag and zoom to look around.</p>')
+loc = sec(head('Find us', 'Pick a <em>location</em>') + mapsec) + sec(head('Visit us', 'Pick your <em>nearest shop</em>', 'Contact us for consulting or more information.') + f'<div class="locs">{loc_cards()}</div>') + sec(f'<div class="two center-v"><div><p class="kicker">Questions?</p><h2>Talk to <em>us</em></h2><p>Call any location, send a message, or stop by. We’re happy to help you find the right shake, tea or coach.</p></div>{form}</div>', 'tint')
 write('locations.html', page('locations.html', 'Locations & Contact | Essential Nutrition', 'Hours, addresses and phone numbers for our Saint John, Lowell, Merrillville and Cedar Lake locations.', loc,
-      phero('Locations', 'Four shops, <em>one team</em>', 'Find hours, directions and phone numbers for the location nearest you.'), LEAF_CSS, LEAF_JS))
+      phero('Locations', 'Four shops, <em>one team</em>', 'Find hours, directions and phone numbers for the location nearest you.')))
 
 # ---------- JOIN ----------
 bt = ''.join(f'<p>{e(t)}</p>' for t in S['biz_text'])
