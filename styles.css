@@ -14,7 +14,7 @@ h1{font-size:clamp(3rem,8vw,5.8rem)}
 h2{font-size:clamp(2.3rem,5vw,3.5rem)}
 h3{font-size:1.7rem;font-weight:700}
 /* the one hand-drawn flourish: a wavy underline on the highlighted word */
-em{font-style:normal;color:var(--green);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='8' viewBox='0 0 40 8'%3E%3Cpath d='M0 4 Q5 0 10 4 T20 4 T30 4 T40 4' fill='none' stroke='%23e8731a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x left bottom/40px 8px;padding-bottom:.12em}
+em{font-style:normal;color:var(--green)}
 .phero em,.board em{color:var(--lime)}
 .wrap{max-width:1120px;margin:0 auto}
 .center{text-align:center}
@@ -224,3 +224,29 @@ details{margin-bottom:1rem}summary{cursor:pointer;font-weight:700;color:var(--gr
   .note{font-size:1.4rem}
 }
 .hero h1{margin-bottom:1.2rem}.nfacts p{display:block}
+
+/* basic, thin type */
+body{font-size:1rem;font-weight:400;line-height:1.65}
+h1,h2,h3,h4{text-transform:none;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{font-size:1.35rem;font-weight:600}
+.phero h1{font-size:clamp(2.3rem,5.5vw,3.6rem)}
+.site-header nav a{font-family:var(--body);font-weight:500;font-size:.95rem;letter-spacing:0;text-transform:none}
+.btn{font-family:var(--body);font-weight:600;font-size:.95rem;letter-spacing:0;text-transform:none;padding:.65rem 1.4rem}
+.btn-sm{font-size:.88rem;padding:.4rem .9rem}
+.kicker{font-family:var(--body);font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transform:none;display:block;margin-bottom:.5rem}
+.note{font-family:var(--body);font-style:italic;font-weight:400;font-size:1.05rem;transform:rotate(-3deg)}
+.num{font-family:var(--body);font-weight:600;font-size:2rem}
+.pbody b,.catcard b,.prod b,.menu-list b{font-family:var(--body);font-weight:600;text-transform:none;letter-spacing:-.01em}
+.pbody b{font-size:1.3rem}.catcard b{font-size:1.7rem}.prod b{font-size:1rem;line-height:1.25}.menu-list b{font-size:1.05rem}
+.catcard span{font-weight:500}
+.flcol h3{font-family:var(--body);font-weight:600;font-size:1.4rem;letter-spacing:-.01em}
+.addin h4{font-family:var(--body);font-weight:600;font-size:1.05rem}
+.chip{font-family:var(--body);font-weight:500;font-size:.9rem;letter-spacing:0;text-transform:none}
+.cbody h3{font-size:1.7rem}
+.cta-line{font-family:var(--body);font-weight:500;font-size:1.3rem;text-transform:none}
+.foot-locs h4{font-size:1.05rem}
+.pill{font-family:var(--body);font-size:.85rem;font-weight:500;transform:none}
+.hrs b{font-weight:500}
+.nfacts h4{font-weight:800}
+.lead{font-size:1.15rem}
+.rbody h3,.loc h3{font-size:1.4rem}
