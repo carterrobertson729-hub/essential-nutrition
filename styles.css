@@ -250,3 +250,31 @@ h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{fon
 .nfacts h4{font-weight:800}
 .lead{font-size:1.15rem}
 .rbody h3,.loc h3{font-size:1.4rem}
+
+/* plain cards and buttons */
+.btn,.btn-sm{box-shadow:none;border:1px solid var(--green);border-radius:8px}
+.btn:hover{transform:none;background:#25670f;box-shadow:none}
+.btn-ghost,.btn-ghost-dark{background:transparent;color:var(--ink);border-color:#b9b29a}
+.btn-ghost:hover,.btn-ghost-dark:hover{background:var(--card);border-color:var(--ink)}
+.site-footer .btn{box-shadow:none;border-color:var(--lime);background:transparent;color:var(--lime)}
+.menu-btn{border:1px solid var(--line);border-radius:8px}
+.site-header{border-bottom:1px solid var(--line)}
+.hero{border-bottom:0}
+.path,.catcard,.panel,.prod,.coach,.rcard,.contact,.rounded,.nfacts{border:1px solid var(--line);box-shadow:none;border-radius:12px;overflow:hidden}
+.path:nth-child(n){transform:none}
+.path:hover,.catcard:hover,.prod:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(22,26,21,.1)}
+.pimg,.rimg,.cimg{border-color:var(--line)}
+.catcard{border:0}
+.chip,#q,.contact input,.contact textarea{border:1px solid #b9b29a;border-radius:8px}
+#q:focus{outline:2px solid var(--green)}
+.chip.on{border-color:var(--ink)}
+.tag-pb{transform:none;border-radius:4px}
+.flcols{border:0;box-shadow:none;border-radius:12px;overflow:hidden}
+.disclaimer{border:1px solid var(--line);border-radius:10px}
+.locs{border-top:1px solid var(--line)}
+.taped{transform:none;box-shadow:0 6px 20px rgba(22,26,21,.15);padding:0;background:none}
+.taped:before,.taped:after{display:none}
+.hero-photo{border-radius:14px}
+.note{display:none}
+.nfacts{border:2px solid var(--ink);border-radius:6px}
+.phero{border-bottom:4px solid var(--green-logo)}
