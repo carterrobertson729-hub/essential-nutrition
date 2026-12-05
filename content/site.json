@@ -1,0 +1,738 @@
+{
+ "name": "Essential Nutrition",
+ "store_url": "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/",
+ "email": "essentialnutritionllc@gmail.com",
+ "goal": "Essential Nutrition believes that all you need are the right tools to follow your personal health plan. That’s why we provide not only personalized services but also the products you need to make following your personal health plan easier.",
+ "locations": [
+  {
+   "id": "stjohn",
+   "name": "Essential Nutrition",
+   "town": "Saint John",
+   "addr": "8420 Wicker Ave.",
+   "city": "Saint John, IN 46373",
+   "phone": "219-558-0111",
+   "hours": [
+    [
+     "Mon–Fri",
+     "6:00 AM – 4:00 PM"
+    ],
+    [
+     "Sat",
+     "8:00 AM – 3:00 PM"
+    ],
+    [
+     "Sun",
+     "9:00 AM – 2:00 PM"
+    ]
+   ],
+   "open": {
+    "wk": [
+     6,
+     16
+    ],
+    "sat": [
+     8,
+     15
+    ],
+    "sun": [
+     9,
+     14
+    ]
+   }
+  },
+  {
+   "id": "lowell",
+   "name": "Essential Lowell",
+   "town": "Lowell",
+   "addr": "181 Deanna Dr.",
+   "city": "Lowell, IN 46356",
+   "phone": "219-690-3040",
+   "hours": [
+    [
+     "Mon–Fri",
+     "6:00 AM – 4:00 PM"
+    ],
+    [
+     "Sat",
+     "8:00 AM – 1:00 PM"
+    ],
+    [
+     "Sun",
+     "8:00 AM – 1:00 PM"
+    ]
+   ],
+   "open": {
+    "wk": [
+     6,
+     16
+    ],
+    "sat": [
+     8,
+     13
+    ],
+    "sun": [
+     8,
+     13
+    ]
+   }
+  },
+  {
+   "id": "legacy",
+   "name": "Legacy Nutrition",
+   "town": "Merrillville",
+   "addr": "4911 E. 81st Ave.",
+   "city": "Merrillville, IN 46410",
+   "phone": "219-940-3097",
+   "hours": [
+    [
+     "Mon–Fri",
+     "6:30 AM – 4:00 PM"
+    ],
+    [
+     "Sat",
+     "8:00 AM – 2:00 PM"
+    ],
+    [
+     "Sun",
+     "Closed"
+    ]
+   ],
+   "open": {
+    "wk": [
+     6.5,
+     16
+    ],
+    "sat": [
+     8,
+     14
+    ],
+    "sun": null
+   }
+  },
+  {
+   "id": "focus",
+   "name": "Focus Nutrition",
+   "town": "Cedar Lake",
+   "addr": "9849 Lincoln Plaza Way",
+   "city": "Cedar Lake, IN 46303",
+   "phone": "219-390-7233",
+   "hours": [
+    [
+     "Mon–Fri",
+     "7:00 AM – 4:00 PM"
+    ],
+    [
+     "Sat",
+     "9:00 AM – 2:00 PM"
+    ],
+    [
+     "Sun",
+     "9:00 AM – 2:00 PM"
+    ]
+   ],
+   "open": {
+    "wk": [
+     7,
+     16
+    ],
+    "sat": [
+     9,
+     14
+    ],
+    "sun": [
+     9,
+     14
+    ]
+   }
+  }
+ ],
+ "meal_shakes": {
+  "title": "Formula 1 Healthy Meal Nutritional Shake Mix",
+  "bullets": [
+   "Fiber and 17 g of protein (of which 9 g are provided by soy protein, and 8 g are provided when mixed with 8 oz. of nonfat milk) help support weight management",
+   "21 vitamins and minerals",
+   "170 calories when prepared as directed",
+   "0 cholesterol, 0 trans fats",
+   "Excellent source of antioxidant Vitamins A (as beta-carotene), C and E"
+  ],
+  "items": [
+   [
+    "Banana Caramel",
+    "shake-banana-caramel",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/2628"
+   ],
+   [
+    "Chocolate",
+    "shake-chocolate",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3107"
+   ],
+   [
+    "Vanilla",
+    "shake-vanilla",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3106"
+   ],
+   [
+    "Caramel Apple",
+    "shake-seasonal",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/2128"
+   ],
+   [
+    "Piña Colada",
+    "shake-83",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3141"
+   ],
+   [
+    "Cookies ’N Cream",
+    "shake-cookies",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3110"
+   ],
+   [
+    "Orange Cream",
+    "shake-82",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1164"
+   ],
+   [
+    "Mint Chocolate",
+    "shake-81",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3138"
+   ],
+   [
+    "Wild Berry",
+    "shake-80",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3108"
+   ],
+   [
+    "Peanut",
+    "shake-84",
+    "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1929"
+   ]
+  ]
+ },
+ "boosters": [
+  [
+   "Peanut Cookie",
+   "boost-peanut-cookie",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1250"
+  ],
+  [
+   "Chocolate",
+   "boost-chocolate",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1123"
+  ],
+  [
+   "Vanilla",
+   "boost-vanilla",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1426"
+  ],
+  [
+   "Wild Berry",
+   "boost-wild-berry",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3119"
+  ],
+  [
+   "Peach Mango",
+   "boost-peach-mango",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/3121"
+  ]
+ ],
+ "teas": [
+  [
+   "Raspberry",
+   "tea-raspberry",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0256"
+  ],
+  [
+   "Peach",
+   "tea-peach",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0257"
+  ],
+  [
+   "Lemon",
+   "tea-lemon",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0255"
+  ],
+  [
+   "Original",
+   "tea-original",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0105"
+  ],
+  [
+   "Cinnamon",
+   "tea-cinnamon",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0195"
+  ],
+  [
+   "Pomegranate",
+   "",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/1428"
+  ],
+  [
+   "Peppermint",
+   "tea-peppermint",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/044K"
+  ],
+  [
+   "N-R-G",
+   "tea-nrg",
+   "https://essential-nutrition.goherbalife.com/Catalog/Product/Details/en-US/0102"
+  ]
+ ],
+ "weightloss": [
+  [
+   "Herbal Tea Concentrate",
+   "wl-tea",
+   "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/"
+  ],
+  [
+   "Prolessa® Duo",
+   "wl-prolessa",
+   "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/"
+  ],
+  [
+   "Cell-U-Loss®",
+   "wl-celuloss",
+   "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/"
+  ],
+  [
+   "Total Control®",
+   "wl-total-control",
+   "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/"
+  ],
+  [
+   "Thermo-Bond®",
+   "wl-thermobond",
+   "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/"
+  ]
+ ],
+ "aloe": [
+  "Mango",
+  "Cranberry",
+  "Mandarin Orange"
+ ],
+ "aloe_note": "Good for hair, skin, acne, digestion, helps absorb nutrients",
+ "tea_base": [
+  "Original",
+  "Lemon",
+  "Peach",
+  "Raspberry",
+  "Chai",
+  "Cinnamon",
+  "Pomegranate",
+  "Natural Raw Guarana"
+ ],
+ "tea_note": "Boosts metabolism, burns calories, flushes toxins out, mental focus, clean energy, no crash",
+ "tea_sizes": "All teas are available in 16, 20, or 32 oz. Gargantuan Teas are only available in 32 oz.",
+ "specialty_teas": [
+  [
+   "Berry Potion",
+   "Berrylicious"
+  ],
+  [
+   "Blue Blast",
+   "Blue Raspberry"
+  ],
+  [
+   "Cherry Bomb",
+   "Cherry, Cherry, Cherry"
+  ],
+  [
+   "Cherry Limeade",
+   "Cherry & Lime"
+  ],
+  [
+   "Flirtini",
+   "Raspberry, Strawberry, Lemonade (+$1)"
+  ],
+  [
+   "Hello Sunshine",
+   "Peach & Orange"
+  ],
+  [
+   "Hot Tamale",
+   "Hot Cinnamon"
+  ],
+  [
+   "Krazy Chai",
+   "Brown Sugga"
+  ],
+  [
+   "Mango Tango",
+   "Peach & Mango"
+  ],
+  [
+   "Ninja Turtle",
+   "Lemon Lime"
+  ],
+  [
+   "Pink Panther",
+   "Pomegranate Flavor"
+  ],
+  [
+   "Raspberry Blastoff",
+   "Raspberry & Pomegranate"
+  ],
+  [
+   "Russian Twist",
+   "Cinnamon & Orange"
+  ],
+  [
+   "Sunny Day",
+   "Orange & Pineapple"
+  ],
+  [
+   "Sweet Tart",
+   "Lemon–Lime (Tarty)"
+  ],
+  [
+   "Tropical Sunrise",
+   "Strawberry Madness"
+  ]
+ ],
+ "gargantuan": [
+  [
+   "Bahama Mama",
+   "Mixed Tropical Fruit with a Kick"
+  ],
+  [
+   "Ferrari",
+   "Boost Up with a Citrus Punch"
+  ],
+  [
+   "Red Lambo",
+   "Take Off with a Berry Blast"
+  ]
+ ],
+ "coffee_text": "Try our new coffee with Fat Burner Creamer, poured over ice for a new and refreshing drink! This “Iced Coffee” option still has 24 essential vitamins and minerals, 145 calories, 17 g protein, and 5 g fiber.",
+ "coffee_orig": [
+  "House Blend",
+  "Mocha"
+ ],
+ "coffee_rec": [
+  "Caramel",
+  "Peppermint",
+  "White Chocolate",
+  "Cookie Dough",
+  "Vanilla Bean"
+ ],
+ "addins": [
+  [
+   "Protein",
+   [
+    "Peanut Butter",
+    "Almond Butter",
+    "Oats"
+   ]
+  ],
+  [
+   "Fruit",
+   [
+    "Spinach",
+    "Blueberries",
+    "Banana",
+    "Strawberries",
+    "Pineapple"
+   ]
+  ],
+  [
+   "Fiber",
+   [
+    "Apple",
+    "Choco",
+    "Unflavored"
+   ]
+  ],
+  [
+   "Liftoff",
+   [
+    "Pomegranate",
+    "Lemon Lime",
+    "Tropical",
+    "Orange"
+   ]
+  ],
+  [
+   "Prepare",
+   [
+    "Tropical Mango"
+   ]
+  ],
+  [
+   "BCAAs",
+   [
+    "Green Apple"
+   ]
+  ],
+  [
+   "Beverage Drink Mix",
+   [
+    "Peach Mango",
+    "Wild Berry"
+   ]
+  ],
+  [
+   "Best Defense",
+   [
+    "Orange Boost"
+   ]
+  ],
+  [
+   "Collagen Booster",
+   [
+    "Strawberry Lemonade"
+   ]
+  ],
+  [
+   "Prolessa Duo",
+   [
+    "Donut",
+    "Unflavored"
+   ]
+  ],
+  [
+   "Simply Probiotic",
+   [
+    "Unflavored"
+   ]
+  ],
+  [
+   "Niteworks",
+   [
+    "Lemon"
+   ]
+  ],
+  [
+   "Immunity Essentials",
+   [
+    "Hint of Rosemary"
+   ]
+  ]
+ ],
+ "bowl_text": "Try your favorite meal replacement shake mixed into warm, hearty oats for a delicious breakfast meal! This breakfast bowl option provides 24 essential vitamins and minerals, 22 g of protein, and 8–10 g of fiber.",
+ "bowls": [
+  "Banana Caramel",
+  "Banana Muffin",
+  "Blueberry Muffin",
+  "Blueberry Pancake",
+  "Brown Sugar & Oats",
+  "Brown Sugar Cinnamon Poptart",
+  "Cap’n Crunch",
+  "Cinnamon Roll",
+  "Cinna Toast",
+  "Curious George",
+  "Fruity Pebbles",
+  "Oatmeal Peanut Butter",
+  "Oatmeal Raisin",
+  "Peanut Butter Cookie",
+  "Ummm",
+  "White Chocolate Peanut Butter"
+ ],
+ "shake_stats": [
+  [
+   "Calories",
+   "145"
+  ],
+  [
+   "Protein",
+   "17.5 g"
+  ],
+  [
+   "Fiber",
+   "3 g"
+  ],
+  [
+   "Sugar",
+   "5–9 g"
+  ],
+  [
+   "Fat",
+   "3 g"
+  ],
+  [
+   "Net carbs",
+   "10–12 g"
+  ]
+ ],
+ "coaches": [
+  {
+   "n": "Todd",
+   "p": "coach-todd",
+   "l": "https://essential-nutrition.goherbalife.com/Catalog/Home/Index/en-US/",
+   "t": "My goal is to educate people about what it means to have a healthy and active lifestyle. I continually strive for improvement. I encourage others to do the same. You don’t have to run 5 miles or lift too much weight right away. If you do one extra push up a day, add 2 extra pounds, or run that extra 5 seconds, these small changes will add up to big improvements. I started Herbalife about 5 years ago when I was introduced to the products by a friend. I have been in the weightlifting and bodybuilding world for most of my life, but I didn’t have the knowledge about what to look for in my nutritional products, or how to maintain a helpful meal plan for my goals. Through Herbalife, I’ve been able to achieve the energy level and physique I want. I feel better now than I ever have!"
+  },
+  {
+   "n": "Sarah",
+   "p": "coach-sarah",
+   "l": "https://skrasnow.goherbalife.com/en-us",
+   "t": "I originally started my Herbalife journey in 2014. At the time I was a 3 sport athlete, but definitely didn’t look like one. I started off by drinking the shakes and the peach beverage drink mix just because it tastes amazing. About a year later, my dad decided he wanted to open his own storefront for Herbalife products and we started a 90 Day Overall Transformation Challenge. After this challenge, I lost 16 lbs of fat, went down 2 visceral ratings, and lost 15 years off my metabolic age. I instantly turned this into a lifestyle. I started eating better, feeling better, and even looking better! My passion is to help others achieve their healthy lifestyle & have fun doing it! This product has changed my life for the better, and allows me to follow my dreams while doing it!"
+  },
+  {
+   "n": "Kelly",
+   "p": "coach-kelly",
+   "l": "http://kellycripe.goherbalife.com",
+   "t": "I began my Herbalife Journey in the summer of 2020. After years of depression and anxiety, weight gain and loss, I decided it was time for a change. I was tired of being heavier than I should be, exhausted daily, and suffering from pain and inflammation. I joined the 21 Day Challenge and it changed my life. Down 30 lbs, experiencing more energy and feeling amazing, I decided it was time to help others do what I had done. Herbalife changed my life, and I wanted to help others do the same. In 6 short months, I turned my health around, built a business I could easily run while being a mom of four, and I am now opening my own Nutrition Club! No matter where you are in life, mindset and determination can turn it all around."
+  },
+  {
+   "n": "Lauryn",
+   "p": "coach-lauryn",
+   "l": "http://lclick.goherbalife.com",
+   "t": "Hi everyone! I originally started my Herbalife journey in 2018 when I found a love for going into the shops to get teas and shakes. I then decided to become an Herbalife Distributor once I realized all of the opportunities that the company provides. My favorite part is forming relationships with our customers, while guiding both them and myself towards a healthier lifestyle! I love to hear personal stories about how Herbalife has changed peoples lives! Not only has this pushed me towards being my most healthy self, but it has also helped me realize how competent I am in changing not only my life, but also others!"
+  },
+  {
+   "n": "Radiant",
+   "p": "coach-radiant",
+   "l": "https://rsykes.goherbalife.com",
+   "t": "I started Herbalife because I’ve always been interested in helping others reach their fitness goals and it also allows me to make extra income for my family! I absolutely love working at Essential Nutrition because it helps motivate me stay on track as an Herbalife Distributor as well as maintaining a good relationship with my preferred members. I also enjoy conversations with regular customers and meeting new people!"
+  },
+  {
+   "n": "Casey",
+   "p": "coach-casey",
+   "l": "http://caseymajka.goherbalife.com",
+   "t": "I started my Herbalife journey in 2017 as a side job, while also working a full time job. My full time job was a place I was very unhappy at for years. Finally in 2020 I was able to leave and work for Herbalife full-time. Its been so nice to work from home and its very flexible for me to work my own hours being a new mom. Using the Herbalife product consistently has not only helped me lose the weight from having a baby, but also brought me to the peak of my running endurance and speed. I tried to get into running for years and would always fall off, making many excuses. Now, with the help of Herbalife and a good meal plan, I enjoyed running a 5K, 10K, 15K, half marathon, and full marathon. Now I’m excited to share my knowledge of products and healthy living with you!"
+  },
+  {
+   "n": "Abby",
+   "p": "coach-abby",
+   "l": "http://alutgen.goherbalife.com",
+   "t": "Hi everyone! I started my Herbalife journey in 2020. Since becoming an Herbalife Distributor and Wellness Coach, one of my main goals has been to educate. Making people feel good about themselves and just to feel healthy has always been one of my passions! All I want to do is be able to educate and help my clients with every step of this process. Personally, I use the products to help myself gain healthy weight and muscle. Never did I think that this company would bring me to the place where I am right now, and I couldn’t be happier!"
+  },
+  {
+   "n": "Erica",
+   "p": "coach-erica",
+   "l": "http://ericabanks.goherbalife.com",
+   "t": "I have been using Herbalife products for about 20 years now because I have always loved the shakes and the teas. In the fall of 2020, I realized that I would soon be 40 and I had some weight to lose. But most importantly, I wanted to focus on being healthy, and making healthy choices. I did the 21 Day Cleanse and lost 5 lbs. After that, I joined the 21 Day Challenge and I lost 4 pounds, decreased my body fat, increased muscle, and had my energy back! I felt so much better about myself! I am now an Herbalife Distributor and I want to help others live a healthy lifestyle, as well as make a positive impact in the lives of other people!"
+  },
+  {
+   "n": "Holli",
+   "p": "coach-holli",
+   "l": "http://hollizabek.goherbalife.com",
+   "t": "I was first introduced to Herbalife in 2020 when I began a 21 Day Challenge. After completing the challenge, I felt amazing, and was down 8 pounds! My muscle mass improved and my metabolic age was that of a 28 year old! I am a licensed esthetician for the past 20 years, a certified reiki master, and I am currently training to be a yoga instructor. I love not only working with the health of the skin, but also the wellness of the whole body. I am excited to be a part of this amazing Herbalife family and I look forward to helping you achieve your health and fitness goals!"
+  },
+  {
+   "n": "Robin",
+   "p": "",
+   "l": "https://rpowell.goherbalife.com/",
+   "t": "I started my Herbalife journey in 2020 when a friend introduced me to the products. As a wife and mom of three active boys, it was time to lose weight and become healthier. Over the years, the pounds started to add up, until I was the heaviest I have ever been. My clothes were getting tight and there was no way I was buying a bigger size. I was determined to lose weight. That’s when I decided to give Herbalife a try and start the Three-Day Trial Pack. By day two of the trial, I was hooked. I knew this was something I wanted to continue for myself, and help others do the same. Since starting Herbalife, I have lost weight, I have more energy, and I feel amazing!"
+  }
+ ],
+ "results": [
+  {
+   "n": "Maria",
+   "p": "r-maria",
+   "tag": "30 Day Challenge",
+   "s": [
+    "Down 2.7% body fat",
+    "Down 5 lb body fat",
+    "Down 1 visceral fat rating",
+    "Up 3.2 lb muscle",
+    "Down 7 years in metabolic age"
+   ]
+  },
+  {
+   "n": "Paul",
+   "p": "r-paul",
+   "tag": "30 Day Challenge",
+   "s": [
+    "Down 4.6% body fat",
+    "Down 13.2 lb body fat",
+    "Down 2 visceral fat rating",
+    "Down 12 years in metabolic age"
+   ]
+  },
+  {
+   "n": "Sabrina",
+   "p": "r-sabrina",
+   "tag": "30 Day Challenge",
+   "s": [
+    "Down 3.2% body fat",
+    "Down 10.4 lb body fat",
+    "Down 2 visceral fat rating",
+    "Down 10 years in metabolic age",
+    "Down 12 lb in overall weight"
+   ]
+  },
+  {
+   "n": "Michael",
+   "p": "r-michael",
+   "tag": "15 month timeline",
+   "s": [
+    "Down 17.4 lb of fat",
+    "Down 3 visceral fat ratings",
+    "Down 22 years of metabolic age",
+    "Up 7.6 lb muscle",
+    "Down 9.4 lb overall weight"
+   ]
+  },
+  {
+   "n": "Judy",
+   "p": "r-judy",
+   "tag": "120 day timeline",
+   "s": [
+    "Down 23.8 lb",
+    "Down 6.8% body fat",
+    "Down 21.6 lb of fat",
+    "Down 3 visceral fat ratings",
+    "Down 23 years off metabolic age"
+   ]
+  },
+  {
+   "n": "Joseph",
+   "p": "r-joseph",
+   "tag": "30 Day Challenge",
+   "s": [
+    "Down 9.4 lb",
+    "Down 0.1% body fat",
+    "Down 9 lb fat mass",
+    "Down 2 visceral fat",
+    "Down 10 years metabolic age"
+   ]
+  }
+ ],
+ "before_after": [
+  {
+   "n": "Kelly M.",
+   "p": "ba-kelly",
+   "tag": "2-week timeline",
+   "s": [
+    "Age 35",
+    "7.2 lb lost",
+    "2.8% body fat lost",
+    "8.4 lb body fat mass lost",
+    "9 years of metabolic age lost",
+    "1.2 lb muscle gained",
+    "6.175 inches lost"
+   ]
+  },
+  {
+   "n": "Todd M.",
+   "p": "ba-todd",
+   "tag": "2-week timeline",
+   "s": [
+    "Age 42",
+    "9.6 lb lost",
+    "5.9% body fat lost",
+    "13.8 lb body fat mass lost",
+    "20 years of metabolic age lost",
+    "4 lb muscle gained",
+    "3.2 inches lost"
+   ]
+  },
+  {
+   "n": "Brittany G.",
+   "p": "ba-brittany",
+   "tag": "2-week timeline",
+   "s": [
+    "Age 28",
+    "31 lb lost",
+    "7.4% body fat lost",
+    "21.2 lb body fat mass lost",
+    "19 years of metabolic age lost",
+    "13.75 inches lost"
+   ]
+  }
+ ],
+ "biz_text": [
+  "Once you try our supplements and weight loss products, we know that you will want to spread the word. That’s why we offer business opportunities in the form of member distribution. This multi-level marketing opportunity is perfect for entrepreneurs who want to supply great-tasting nutrition supplements to people in Saint John, IN. By providing people with these shakes and supplements, you are giving them the tools that they need to follow their own personal health plans.",
+  "While there are other companies that you could choose to distribute health-related products for, our distributors come back to us time and time again. This is because we are making great strides to provide our distributors with nutritious meal replacement shakes and supplements. These are quality products that you can count on your client base loving."
+ ],
+ "biz_disclaimer": "Income applicable to the individuals (or examples) depicted and not average. For average financial performance data, see the Statement of Average Gross Compensation Paid by Herbalife at Herbalife.com and MyHerbalife.com."
+}
