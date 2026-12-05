@@ -278,3 +278,23 @@ h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{fon
 .note{display:none}
 .nfacts{border:2px solid var(--ink);border-radius:6px}
 .phero{border-bottom:4px solid var(--green-logo)}
+
+/* give cards and buttons some black so they stand off the page */
+.btn,.btn-sm{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 4px 12px rgba(22,26,21,.28)}
+.btn:hover{background:var(--green);border-color:var(--green);box-shadow:0 6px 16px rgba(47,125,23,.35);transform:translateY(-1px)}
+.btn-ghost,.btn-ghost-dark{background:var(--card);color:var(--ink);border:1.5px solid var(--ink);box-shadow:0 3px 8px rgba(22,26,21,.12)}
+.btn-ghost:hover,.btn-ghost-dark:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.site-header .order{background:var(--green);border-color:var(--green)}
+.site-header .order:hover{background:var(--ink);border-color:var(--ink)}
+.site-footer .btn{background:var(--lime);border-color:var(--lime);color:var(--ink);box-shadow:none}
+.path,.panel,.prod,.coach,.rcard,.contact,.rounded{border:1.5px solid var(--ink);box-shadow:0 8px 22px rgba(22,26,21,.14)}
+.path:hover,.prod:hover{box-shadow:0 14px 30px rgba(22,26,21,.22)}
+.pimg,.rimg,.cimg{border-color:var(--ink)}
+.cimg{border-right:1.5px solid var(--ink)}
+.chip{border:1.5px solid var(--ink)}
+#q,.contact input,.contact textarea{border:1.5px solid var(--ink)}
+.site-header{border-bottom:2px solid var(--ink)}
+.catcard{box-shadow:0 8px 22px rgba(22,26,21,.22)}
+.hero-photo{border:1.5px solid var(--ink);box-shadow:0 10px 28px rgba(22,26,21,.22)}
+.taped{box-shadow:none}
+.flcols{box-shadow:0 10px 28px rgba(22,26,21,.25)}
