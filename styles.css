@@ -307,3 +307,12 @@ h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem)}h3{fon
 .btn-ghost,.btn-ghost-dark{background:var(--card);color:var(--ink);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink)}
 .btn-ghost:hover,.btn-ghost-dark:hover{background:var(--card);color:var(--ink);box-shadow:0 1px 0 var(--ink)}
 .site-footer .btn{background:var(--green);color:#fff;border:2px solid #fff;box-shadow:none}
+
+/* flat green buttons, thin darker-green outline, no 3D */
+.btn,.btn-sm{background:var(--green);color:#fff;border:1.5px solid #1f5a0e;box-shadow:none;transform:none}
+.btn:hover{background:#25670f;border-color:#1f5a0e;box-shadow:none;transform:none}
+.site-header .order{background:var(--green);border-color:#1f5a0e}
+.site-header .order:hover{background:#25670f}
+.btn-ghost,.btn-ghost-dark{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}
+.btn-ghost:hover,.btn-ghost-dark:hover{background:var(--ink);color:#fff;box-shadow:none}
+.site-footer .btn{background:var(--green);color:#fff;border:1.5px solid var(--lime);box-shadow:none}
