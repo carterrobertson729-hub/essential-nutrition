@@ -2,7 +2,7 @@
 :root{
   --green:#2f7d17; --green-logo:#64b446; --lime:#b6e84a; --ink:#161a15; --paper:#f5efe0; --paper-2:#ece4cf; --card:#fffdf6;
   --muted:#5f6355; --line:#d8cfb6; --chalk:#f3f0e4; --board:#1f2722; --orange:#e8731a;
-  --head:'Barlow Condensed','Arial Narrow',sans-serif; --body:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif; --hand:'Caveat Brush','Comic Sans MS',cursive;
+  --head:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --hand:'Inter',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
